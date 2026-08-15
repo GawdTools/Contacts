@@ -1,0 +1,17 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:First Last
+N:Last;First;;;
+EMAIL:user@email.com
+EMAIL;TYPE=INTERNET:user@email.com
+TEL:(555) 789-1234
+TEL;TYPE=MAIN:(555) 789-1234
+TEL;TYPE=CELL:(555) 789-1234
+ADR:PO Box 123;Apartment A1;123 Street Rd;City;OH;12345;US;123 Street Rd\nPO Box 123\nApartment A1\, City\, OH 12345\nUS
+ADR;TYPE=HOME:PO Box 123;Apartment A1;123 Street Rd;City;OH;12345;US;123 Street Rd\nPO Box 123\nApartment A1\, City\, OH 12345\nUS
+ORG:Company
+TITLE:Manager
+BDAY:20000420
+NOTE:This is a sample contact file.
+CATEGORIES:Old,Other,myContacts
+END:VCARD
